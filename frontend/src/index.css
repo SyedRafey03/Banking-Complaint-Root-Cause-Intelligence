@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f7f6f2;
+    color: #1c1b18;
+  }
+
+  html.dark body {
+    background-color: #121413;
+    color: #eae8e1;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f0efe9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d1c7;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b5b1a5;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #181b19;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #323734;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #454c48;
+}
+
+/* Editorial Dark Mode theme mappings */
+html.dark .bg-\[\#F7F6F2\] {
+  background-color: #121413;
+}
+
+html.dark .bg-\[\#FAF9F6\],
+html.dark .bg-\[\#FAF9F5\] {
+  background-color: #181b19;
+}
+
+html.dark .bg-white {
+  background-color: #1d211e;
+}
+
+html.dark .bg-\[\#F4F3EE\],
+html.dark .bg-\[\#EFECE4\] {
+  background-color: #242926;
+}
+
+html.dark .bg-\[\#F2F7F4\],
+html.dark .bg-\[\#EAF4EE\],
+html.dark .bg-\[\#E6F4EC\],
+html.dark .bg-\[\#E4F0E9\] {
+  background-color: #163326;
+}
+
+html.dark .bg-\[\#EBF3FA\] {
+  background-color: #182b40;
+}
+
+html.dark .bg-\[\#FAF0D8\] {
+  background-color: #362a13;
+}
+
+html.dark .bg-\[\#FBECE6\] {
+  background-color: #3a1f18;
+}
+
+html.dark .hover\:bg-\[\#FAF9F6\]:hover,
+html.dark .hover\:bg-\[\#EFECE4\]:hover,
+html.dark .hover\:bg-\[\#E4F0E9\]:hover {
+  background-color: #252a27;
+}
+
+html.dark .hover\:bg-\[\#FBECE6\]:hover {
+  background-color: #3f2119;
+}
+
+html.dark .text-\[\#1C1B18\],
+html.dark .text-\[\#3E3C36\],
+html.dark .hover\:text-\[\#1C1B18\]:hover {
+  color: #f0eee7;
+}
+
+html.dark .text-\[\#5E5C54\] {
+  color: #c2bfb6;
+}
+
+html.dark .text-\[\#75726A\],
+html.dark .text-\[\#8E8B82\],
+html.dark .text-\[\#9E9B92\] {
+  color: #9b9990;
+}
+
+html.dark .text-\[\#165B43\],
+html.dark .text-\[\#1E5B45\],
+html.dark .text-\[\#164B38\],
+html.dark .text-\[\#113A2B\],
+html.dark .text-\[\#165B3A\] {
+  color: #52c997;
+}
+
+html.dark .text-\[\#1D4E89\] {
+  color: #7eb8f0;
+}
+
+html.dark .text-\[\#8F6510\] {
+  color: #e6ba58;
+}
+
+html.dark .text-\[\#A54120\] {
+  color: #f08a6c;
+}
+
+html.dark .border-\[\#E6E4DC\],
+html.dark .border-\[\#ECEAE3\],
+html.dark .border-\[\#D8D4C8\],
+html.dark .border-\[\#D4D1C7\],
+html.dark .border-\[\#C8C4B8\] {
+  border-color: #2d322e;
+}
+
+html.dark .border-\[\#C6E2D1\],
+html.dark .border-\[\#D4E6DC\],
+html.dark .border-\[\#7EC29A\] {
+  border-color: #2a6349;
+}
+
+html.dark .border-\[\#A7C7E7\] {
+  border-color: #2e5580;
+}
+
+html.dark .border-\[\#F0C8B8\] {
+  border-color: #6b3326;
+}
+
+html.dark .divide-\[\#F0EFE9\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #282d2a;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #7c7a72;
+}
+
+html.dark select option {
+  background-color: #1d211e;
+  color: #f0eee7;
+}
